@@ -1,0 +1,6 @@
+[submodule "3 курс/Підтримка веб-застосувань/Website"]
+	path = 3 курс/Підтримка веб-застосувань/Website
+	url = https://github.com/Delukich/Website.git
+[submodule "3 курс/Курсова робота/Coursework"]
+	path = 3 курс/Курсова робота/Coursework
+	url = https://github.com/Delukich/Coursework.git

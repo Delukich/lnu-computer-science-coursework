@@ -1,6 +1,6 @@
-[submodule "3 курс/Підтримка веб-застосувань/Website"]
-	path = 3 курс/Підтримка веб-застосувань/Website
-	url = https://github.com/Delukich/Website.git
-[submodule "3 курс/Курсова робота/Coursework"]
-	path = 3 курс/Курсова робота/Coursework
-	url = https://github.com/Delukich/Coursework.git
+[submodule "Year 3/Web Application Development/Website"]
+	path = Year 3/Web Application Development/Website
+	url = https://github.com/Delukich/ecovision-upscale.git
+[submodule "Year 3/Coursework/Coursework"]
+	path = Year 3/Coursework/Coursework
+	url = https://github.com/Delukich/logistics-profitability-forecasting.git

@@ -1,11 +1,7 @@
-# LNU_AMI
+# Computer Science Coursework
 
-Цей репозиторій містить **лабораторні роботи та практичні завдання**, виконані під час навчання у
-**Львівському національному університеті імені Івана Франка** на **факультеті прикладної математики та інформатики**.
+This repository contains coursework from the Computer Science program at Ivan Franko National University of Lviv.
 
-Освітня програма — **Комп’ютерні науки**.
+Materials are grouped by academic year, then by course or subject. The repository includes programming assignments and projects, laboratory work, reports, notebooks, presentations, and supporting datasets and resources.
 
-Матеріали згруповані за курсами навчання (**1 курс**, **2 курс**, **3 курс**, **4 курс**). У кожній папці зібрані роботи з відповідних дисциплін, що охоплюють основи програмування, алгоритми, структури даних та інші предмети, передбачені навчальним планом.
-
-![Карта курсів](Карта%20курсів.png)
-
+![Course map](Course%20Map.png)

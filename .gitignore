@@ -2,6 +2,7 @@
 # Visual Studio / C#
 # ======================
 .vs/
+**/.vs/
 *.user
 *.suo
 *.userosscache
@@ -12,10 +13,18 @@
 *.bak
 *.log
 *.obj
+*.ilk
+*.idb
+*.recipe
+*.tlog
+*.lastbuildstate
 *.exe
+*.exe.recipe
 *.dll
 *.zip
 *.nupkg
+*.vcxproj.FileListAbsolute.txt
+unsuccessfulbuild
 *.psess
 *.vsp
 *.vspx
@@ -89,3 +98,8 @@ out/
 Thumbs.db
 desktop.ini
 *.tmp
+
+# Keep the vendored Google Test package libraries and their build subdirectories.
+!**/packages/Microsoft.googletest*/lib/native/**/Debug/
+!**/packages/Microsoft.googletest*/lib/native/**/Release/
+!**/packages/Microsoft.googletest*/lib/native/**/*.lib
